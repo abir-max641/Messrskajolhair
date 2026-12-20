@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Messrs Kajol Hair — হেয়ার ক্যাপ প্রস্তুতকারক</title>
+<meta name="claude:search" content="Simple Bengali storefront for Messrs Kajol Hair, a hair cap factory in Bangladesh. A hero banner over a factory photo with the company logo, a catalog of caps such as Mono, 44 and 134, and WhatsApp and phone order buttons. Navy and gold, with a password-protected admin panel to manage products.">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@400;500;600;700&family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#14264b;--navy2:#1d3465;--navy3:#2b457f;--gold:#c9a03c;--gold2:#e8c874;--goldd:#8a6c26;--cream:#fbf7ee;--paper:#fff;--ink:#1c2133;--muted:#667089;--line:#e9e2d0;--wa:#1faa54;--wa2:#25d366;--danger:#c0392b;--ok:#1f8f55;--warn:#b7791f;--r:14px;color-scheme:light}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Hind Siliguri",Inter,system-ui,sans-serif;color:var(--ink);background:#f6f2e8;line-height:1.55;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"Hind Siliguri","Playfair Display",Georgia,serif;line-height:1.2;margin:0;font-weight:700}
+[hidden]{display:none!important}
+img{max-width:100%;display:block}
+a{color:inherit}
+button{font:inherit;cursor:pointer}
+.wrap{width:min(1240px,100% - 32px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:10px;padding:11px 20px;font-weight:600;font-size:15px;text-decoration:none;transition:transform .15s,box-shadow .15s,background .15s;white-space:nowrap}
+.btn:hover{transform:translateY(-1px)}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-wa{background:var(--wa);color:#fff;box-shadow:0 4px 14px rgba(31,170,84,.28)}
+.btn-wa:hover{background:#188a45}
+.btn-gold{background:linear-gradient(135deg,var(--gold2),var(--gold));color:var(--navy);box-shadow:0 4px 14px rgba(201,160,60,.35)}
+.btn-navy{background:var(--navy);color:#fff}
+.btn-ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.45)}
+.btn-line{background:var(--paper);color:var(--navy);border:1.5px solid var(--line)}
+.btn-line:hover{border-color:var(--gold)}
+.btn-sm{padding:8px 14px;font-size:13.5px}
+.btn-danger{background:#fdecea;color:var(--danger)}
+.eyebrow{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.08em;color:var(--goldd)}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo img{width:54px;height:54px;flex:none;object-fit:contain}
+.logo .lt{display:flex;flex-direction:column;line-height:1}
+.logo .m{font:italic 600 12px "Playfair Display",serif;letter-spacing:.28em;color:var(--goldd);margin-bottom:3px}
+.logo .n{font:800 22px "Playfair Display",serif;letter-spacing:.04em;color:var(--navy)}
+.logo .n b{display:block;font:600 11.5px Inter,sans-serif;letter-spacing:.42em;color:var(--navy2);margin-top:4px}
+.badge-logo{background:#fff;border-radius:16px;padding:6px;display:inline-block}
+.stitch{height:10px;background:radial-gradient(circle at 5px 5px,var(--gold) 2px,transparent 2.6px) 0 0/16px 10px repeat-x;opacity:.9}
+</style>
+<style>
+/* header */
+header.top{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.hrow{display:flex;align-items:center;gap:20px;min-height:68px}
+nav.nav{display:flex;gap:6px;margin-left:auto}
+nav.nav a{text-decoration:none;font-weight:500;font-size:15.5px;color:var(--ink);padding:8px 14px;border-radius:999px}
+nav.nav a:hover{background:#fff6dc;color:var(--goldd)}
+.lang{display:inline-flex;border:1.5px solid var(--line);border-radius:999px;overflow:hidden;background:#fff}
+.lang button{border:0;background:none;padding:5px 12px;font-size:13px;font-weight:600;color:var(--muted)}
+.lang button.on{background:var(--navy);color:#fff}
+/* hero */
+.hero{position:relative;color:#fff;background:linear-gradient(100deg,rgba(14,28,62,.9),rgba(14,28,62,.72) 55%,rgba(14,28,62,.5)),url(img/hero-bg.jpg) center/cover}
+.hero .wrap{display:grid;grid-template-columns:1.25fr .75fr;gap:48px;align-items:center;padding:64px 0 72px}
+.hero .lg{background:#fff;border-radius:18px;padding:8px 14px;display:inline-block;box-shadow:0 10px 30px rgba(0,0,0,.3);margin-bottom:26px}
+.hero .lg img{width:150px}
+.pill{display:inline-block;background:rgba(232,200,116,.18);border:1px solid rgba(232,200,116,.6);color:var(--gold2);border-radius:999px;padding:4px 16px;font-size:14px;font-weight:600;margin-bottom:14px}
+.hero h1{font-size:clamp(36px,5.4vw,68px);font-weight:800;line-height:1.12;margin:0 0 16px}
+.hero h1 em{display:block;font-style:normal;color:var(--gold2)}
+.hero p.sub{font-size:18px;opacity:.9;max-width:32em;margin:0 0 28px}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px}
+.btn-white{background:#fff;color:var(--navy)}
+.hcard{background:rgba(255,255,255,.96);color:var(--ink);border-radius:20px;padding:22px 22px 18px;box-shadow:0 24px 60px rgba(0,0,0,.35)}
+.hcard h3{font-size:18px;color:var(--navy);margin-bottom:10px}
+.hl{display:flex;align-items:center;gap:12px;width:100%;text-align:left;background:none;border:0;border-bottom:1px dashed var(--line);padding:11px 2px;font-size:16px;color:var(--ink)}
+.hl span{flex:1;font-weight:500}.hl small{color:var(--muted);font-size:13px}
+.dot{width:11px;height:11px;border-radius:50%;background:var(--ok);flex:none}
+.dot.onrequest{background:var(--gold)}.dot.soldout{background:var(--danger)}
+.hcard a.all{display:block;text-align:center;margin-top:14px;font-weight:600;color:var(--goldd);text-decoration:none}
+/* sections */
+section.s{padding:56px 0 8px}
+.sh{text-align:center;margin-bottom:28px}
+.sh h2{font-size:clamp(26px,3.2vw,38px);color:var(--navy)}
+.sh p{color:var(--muted);margin:8px 0 0}
+.sh h2::after{content:"";display:block;width:90px;margin:10px auto 0;border-top:3px dotted var(--gold)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-bottom:24px}
+.chip{border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:6px 18px;font-size:14.5px;font-weight:500;color:var(--ink)}
+.chip.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(235px,1fr));gap:20px}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(20,38,75,.14);border-color:var(--gold)}
+.card .ph{position:relative;aspect-ratio:1;background:var(--navy);cursor:pointer;overflow:hidden}
+.card .ph img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.card:hover .ph img{transform:scale(1.06)}
+.ph.empty{background:var(--cream);display:grid;place-items:center}.ph.empty img{width:60%;height:auto;object-fit:contain}
+.badge{position:absolute;left:10px;top:10px;font-size:12px;font-weight:700;padding:4px 10px;border-radius:6px;background:#e6f6ec;color:var(--ok)}
+.badge.onrequest{background:#fdf3dc;color:var(--warn)}.badge.soldout{background:#fdecea;color:var(--danger)}
+.star{position:absolute;right:10px;top:10px;background:var(--gold);color:var(--navy);font-size:12px;font-weight:700;padding:4px 10px;border-radius:6px}
+.card .bd{padding:14px 14px 16px;display:flex;flex-direction:column;gap:5px;flex:1}
+.card .cat{font-size:12.5px;font-weight:600;color:var(--goldd)}
+.card h3{font-size:19px;color:var(--navy)}
+.price{font-size:20px;font-weight:700;color:var(--danger)}
+.price small{font-size:13px;color:var(--muted);font-weight:500}
+.price.ask{font-size:14px;color:var(--goldd);font-weight:600}
+.card .act{display:grid;gap:8px;margin-top:auto;padding-top:10px}
+.card .act .btn{width:100%}
+.empty-note{text-align:center;color:var(--muted);padding:40px 0}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;counter-reset:st}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:22px 20px}
+.step::before{counter-increment:st;content:counter(st);width:40px;height:40px;border-radius:50%;background:linear-gradient(135deg,var(--gold2),var(--gold));color:var(--navy);font-weight:700;font-size:18px;display:grid;place-items:center;margin-bottom:12px}
+.step h3{font-size:18px;color:var(--navy);margin-bottom:5px}.step p{margin:0;color:var(--muted);font-size:14.5px}
+.contact-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:20px;align-items:start}
+.cbox{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:22px}
+.crow{display:flex;gap:14px;align-items:center;padding:13px 0;border-bottom:1px dashed var(--line)}
+.crow:last-of-type{border:0}
+.crow .ic{width:44px;height:44px;border-radius:12px;background:#fff6dc;color:var(--goldd);display:grid;place-items:center;flex:none}
+.crow .ic svg{width:21px;height:21px}
+.crow small{display:block;color:var(--muted);font-size:12.5px}
+.crow b{font-size:16px;word-break:break-all}
+.crow .btn{margin-left:auto}
+form.inq{display:grid;gap:12px}
+.fld{display:grid;gap:5px}
+.fld label{font-size:13.5px;font-weight:600;color:var(--navy)}
+.fld input,.fld select,.fld textarea{font:inherit;font-size:15px;padding:10px 13px;border:1.5px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);width:100%}
+.fld input:focus,.fld select:focus,.fld textarea:focus{outline:2px solid var(--gold);border-color:transparent}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+footer{background:#0f1c3b;color:rgba(255,255,255,.78);margin-top:60px}
+footer .wrap{display:grid;grid-template-columns:1.3fr 1fr 1.2fr;gap:32px;padding:38px 0 22px}
+footer h4{color:#fff;margin:0 0 10px;font-size:16px;font-family:inherit}
+footer a{display:block;text-decoration:none;padding:3px 0;font-size:14.5px;color:inherit}
+footer a:hover{color:var(--gold2)}
+footer p{margin:12px 0 0;font-size:14.5px;max-width:28em}
+footer .copy{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.12);padding-top:16px;font-size:13px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+.fab{position:fixed;right:16px;bottom:16px;z-index:60;width:58px;height:58px;border-radius:50%;background:var(--wa2);color:#fff;display:grid;place-items:center;box-shadow:0 10px 24px rgba(0,0,0,.3)}
+.fab svg{width:30px;height:30px}
+.ov{position:fixed;inset:0;background:rgba(10,16,36,.6);backdrop-filter:blur(3px);z-index:100;display:grid;place-items:center;padding:18px;overflow:auto}
+.modal{background:#fff;border-radius:20px;width:min(860px,100%);max-height:92vh;overflow:auto;position:relative;box-shadow:0 30px 80px rgba(0,0,0,.4)}
+.modal .x{position:absolute;right:14px;top:14px;width:38px;height:38px;border-radius:50%;border:0;background:rgba(255,255,255,.92);z-index:2;box-shadow:0 2px 8px rgba(0,0,0,.2);font-size:18px}
+.pm{display:grid;grid-template-columns:1fr 1fr}
+.pm .im{background:var(--navy);min-height:320px}.pm .im img{width:100%;height:100%;object-fit:cover}
+.pm .tx{padding:32px 28px;display:flex;flex-direction:column;gap:12px}
+.pm h2{font-size:30px;color:var(--navy)}
+.spec{border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:14px}
+.spec div{display:flex;justify-content:space-between;gap:10px;padding:9px 14px;border-bottom:1px solid var(--line)}
+.spec div:last-child{border:0}.spec span{color:var(--muted)}.spec b{text-align:right}
+.toast{position:fixed;left:50%;bottom:26px;transform:translateX(-50%);background:var(--navy);color:#fff;padding:12px 20px;border-radius:12px;z-index:200;font-size:14.5px;box-shadow:0 12px 30px rgba(0,0,0,.3);max-width:90vw}
+[id]{scroll-margin-top:80px}
+@media (max-width:900px){
+ .hero .wrap{grid-template-columns:1fr;padding:44px 0 52px}
+ .steps{grid-template-columns:1fr 1fr}.contact-grid{grid-template-columns:1fr}footer .wrap{grid-template-columns:1fr}
+ .pm{grid-template-columns:1fr}.pm .im{min-height:240px;aspect-ratio:1}
+}
+@media (max-width:640px){
+ header.top{position:static}.hrow{flex-wrap:wrap;gap:8px 12px;padding:10px 0}
+ .hrow .lang{margin-left:auto}.hrow .btn-wa{display:none}
+ nav.nav{order:3;flex-basis:100%;margin:0;overflow-x:auto;scrollbar-width:none}nav.nav a{white-space:nowrap}
+ .logo img{width:46px;height:46px}.logo .n{font-size:19px}
+ .hero .lg img{width:120px}.hero p.sub{font-size:16px}
+ .grid{grid-template-columns:1fr 1fr;gap:12px}.card h3{font-size:16px}.price{font-size:17px}.card .bd{padding:10px 10px 12px}
+ .steps,.two{grid-template-columns:1fr}
+ .cbox{padding:16px}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+<style>
+/* admin */
+#admin{min-height:100vh;background:#f2efe7}
+.login{min-height:100vh;display:grid;place-items:center;padding:20px;background:linear-gradient(160deg,var(--navy),var(--navy2))}
+.login .box{background:#fff;border-radius:22px;padding:30px;width:min(400px,100%);box-shadow:0 30px 70px rgba(0,0,0,.4)}
+.login .fl{width:190px;margin:0 auto 10px}
+.login h2{text-align:center;font-size:24px;color:var(--navy);margin-bottom:4px}
+.login p.s{text-align:center;color:var(--muted);font-size:14px;margin:0 0 20px}
+.err{color:var(--danger);font-size:13.5px;min-height:18px}
+.ad{display:grid;grid-template-columns:240px 1fr;min-height:100vh}
+.side{background:var(--navy);color:#fff;padding:22px 16px;display:flex;flex-direction:column;gap:6px;position:sticky;top:0;height:100vh}
+.side .logo{padding:4px 6px 18px}.side .logo .badge-logo{padding:3px}.side .logo img{width:44px;height:44px}.side .logo .n{font-size:17px;color:#fff}.side .logo .m{color:var(--gold2)}.side .logo .n b{color:var(--gold2)}
+.side button.t,.side a.t{display:flex;gap:11px;align-items:center;text-align:left;background:none;border:0;color:rgba(255,255,255,.78);padding:11px 14px;border-radius:12px;font-weight:500;font-size:15px;text-decoration:none}
+.side .t svg{width:19px;height:19px}
+.side .t:hover{background:rgba(255,255,255,.08)}
+.side .t.on{background:linear-gradient(135deg,var(--gold2),var(--gold));color:var(--navy);font-weight:700}
+.side .sp{flex:1}
+.main-a{padding:26px 30px 60px;min-width:0}
+.bar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:22px}
+.bar h2{font-size:28px;color:var(--navy)}
+.bar .r{margin-left:auto;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.sync{font-size:12.5px;font-weight:600;padding:5px 12px;border-radius:999px;background:#e5f6ec;color:var(--ok)}
+.sync.loc{background:#fdf3dc;color:var(--warn)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;margin-bottom:22px}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px}
+.stat small{color:var(--muted);font-weight:500}
+.stat b{display:block;font:700 34px "Playfair Display",serif;color:var(--navy);margin-top:2px}
+.panel{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px;margin-bottom:18px}
+.panel h3{font-size:18px;color:var(--navy);margin-bottom:14px}
+.two-p{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.bars{display:grid;gap:10px}
+.bars .b{display:grid;grid-template-columns:110px 1fr 28px;gap:10px;align-items:center;font-size:14px}
+.bars .tr{height:10px;border-radius:99px;background:#efe9d9;overflow:hidden}
+.bars .tr i{display:block;height:100%;background:linear-gradient(90deg,var(--gold),var(--gold2));border-radius:99px}
+.alist{display:grid;max-height:420px;overflow:auto}
+.alist div{display:flex;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);font-size:14px}
+.alist time{color:var(--muted);font-size:12.5px;white-space:nowrap;min-width:118px}
+.prow{display:grid;grid-template-columns:54px 1.4fr 1fr 150px auto;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.prow:last-child{border:0}
+.prow .th{width:54px;height:54px;border-radius:12px;background:var(--navy);overflow:hidden}
+.prow .th img{width:100%;height:100%;object-fit:cover}
+.prow b{display:block;color:var(--navy)}.prow small{color:var(--muted)}
+.prow select{font:inherit;font-size:13.5px;padding:7px 9px;border:1.5px solid var(--line);border-radius:10px;background:#fff}
+.prow .ac{display:flex;gap:6px}
+.chk{display:flex;gap:9px;align-items:center;font-size:14.5px}
+.form{padding:30px;display:grid;gap:14px}
+.form h2{font-size:26px;color:var(--navy)}
+.imgbox{display:flex;gap:14px;align-items:center}
+.imgbox .pv{width:92px;height:92px;border-radius:14px;background:var(--cream);border:1.5px dashed var(--line);overflow:hidden;flex:none;display:grid;place-items:center;color:var(--muted);font-size:12px}
+.imgbox .pv img{width:100%;height:100%;object-fit:cover}
+.note{background:#fff8e5;border:1px solid #f0dfaa;border-radius:12px;padding:12px 14px;font-size:13.5px;color:#6d5718}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px}
+@media (max-width:900px){
+ .ad{grid-template-columns:1fr}
+ .side{position:static;height:auto;flex-direction:row;flex-wrap:wrap;align-items:center;padding:12px}
+ .side .logo{padding:0 8px 0 0}.side .sp{display:none}
+ .side .t{padding:8px 12px!important;font-size:14px!important}
+ .main-a{padding:18px 14px 50px}.two-p{grid-template-columns:1fr}
+ .prow{grid-template-columns:54px 1fr}.prow .c3,.prow .c4{grid-column:2}.prow .ac{grid-column:1/-1}
+}
+</style>
+</head>
+<body>
+<div id="site">
+<header class="top" id="top">
+ <div class="wrap hrow">
+  <a class="logo" href="#top" aria-label="Messrs Kajol Hair"><img src="img/emblem.png" alt=""><span class="lt"><span class="m">Messrs</span><span class="n">KAJOL<b>HAIR</b></span></span></a>
+  <nav class="nav">
+   <a href="#top" data-i18n="navHome">Home</a><a href="#products" data-i18n="navCaps">Caps</a><a href="#process" data-i18n="navProcess">How to order</a><a href="#contact" data-i18n="navContact">Contact</a>
+  </nav>
+  <div class="lang" role="group" aria-label="Language"><button data-lang="bn" class="on">বাংলা</button><button data-lang="en">EN</button></div>
+  <a class="btn btn-wa btn-sm" data-wa="hello" target="_blank" rel="noopener"><span data-ic="wa"></span><span data-i18n="orderWa">Order on WhatsApp</span></a>
+ </div>
+</header>
+
+<section class="hero">
+ <div class="wrap">
+  <div>
+   <div class="lg"><img src="img/logo-full.png" alt="Messrs Kajol Hair"></div><br>
+   <span class="pill" data-i18n="heroPill">Direct from the factory</span>
+   <h1><span data-i18n="h1a">Hair caps,</span><em data-i18n="h1b">straight from the factory</em></h1>
+   <p class="sub" data-i18n="heroSub">Mono, 44, 134, lace and thin skin — made by hand in your size, color and density. Message us on WhatsApp for price and orders.</p>
+   <div class="cta-row">
+    <a class="btn btn-wa" data-wa="hello" target="_blank" rel="noopener"><span data-ic="wa"></span><span data-i18n="orderWa">Order on WhatsApp</span></a>
+    <a class="btn btn-white" href="#products" data-i18n="ctaView">Browse caps</a>
+   </div>
+  </div>
+  <div class="hcard">
+   <h3 data-i18n="heroCard">Our cap types</h3>
+   <div id="heroList"></div>
+   <a class="all" href="#products" data-i18n="heroAll">See all caps →</a>
+  </div>
+ </div>
+</section>
+
+<section class="s" id="products"><div class="wrap">
+ <div class="sh"><h2 data-i18n="colT">Our hair caps</h2><p data-i18n="colP">Tap a cap for details, or message us on WhatsApp to order.</p></div>
+ <div class="chips" id="chips"></div>
+ <div class="grid" id="grid"></div>
+ <div class="empty-note" id="noRes" hidden data-i18n="noRes">No caps found.</div>
+</div></section>
+
+<section class="s" id="process"><div class="wrap">
+ <div class="sh"><h2 data-i18n="prT">How to order</h2></div>
+ <div class="steps">
+  <div class="step"><h3 data-i18n="s1t">Pick a cap</h3><p data-i18n="s1p">Choose the style you like from the collection above.</p></div>
+  <div class="step"><h3 data-i18n="s2t">Send your specs</h3><p data-i18n="s2p">Message us size, color, density, length, curl and quantity on WhatsApp.</p></div>
+  <div class="step"><h3 data-i18n="s3t">Confirm price</h3><p data-i18n="s3p">We reply with price, lead time and sample options.</p></div>
+  <div class="step"><h3 data-i18n="s4t">Production &amp; delivery</h3><p data-i18n="s4p">We make, inspect, pack and ship your order.</p></div>
+ </div>
+</div></section>
+
+<section class="s" id="contact"><div class="wrap">
+ <div class="sh"><h2 data-i18n="ctT">Place your order</h2></div>
+ <div class="contact-grid">
+  <div class="cbox">
+   <div class="crow"><div class="ic" data-ic="wa"></div><div><small>WhatsApp</small><b id="cWa"></b></div><a class="btn btn-wa btn-sm" data-wa="hello" target="_blank" rel="noopener" data-i18n="chat">Chat</a></div>
+   <div class="crow"><div class="ic" data-ic="phone"></div><div><small data-i18n="phone">Phone</small><b id="cPh"></b></div><a class="btn btn-line btn-sm" id="callBtn" data-i18n="call">Call</a></div>
+   <div class="crow"><div class="ic" data-ic="user"></div><div><small data-i18n="waUser">WhatsApp username</small><b id="cUser"></b></div><button class="btn btn-line btn-sm" id="copyUser" data-i18n="copy">Copy</button></div>
+   <div class="crow" id="rowMail" hidden><div class="ic" data-ic="mail"></div><div><small>Email</small><b id="cMail"></b></div></div>
+   <div class="crow"><div class="ic" data-ic="pin"></div><div><small data-i18n="loc">Location</small><b id="cLoc"></b></div></div>
+  </div>
+  <div class="cbox">
+   <form class="inq" id="inq">
+    <div class="two">
+     <div class="fld"><label for="iName" data-i18n="fName">Your name</label><input id="iName" required></div>
+     <div class="fld"><label for="iCountry" data-i18n="fCountry">Country</label><input id="iCountry"></div>
+    </div>
+    <div class="two">
+     <div class="fld"><label for="iCap" data-i18n="fCap">Cap type</label><select id="iCap"></select></div>
+     <div class="fld"><label for="iQty" data-i18n="fQty">Quantity (pcs)</label><input id="iQty" inputmode="numeric"></div>
+    </div>
+    <div class="fld"><label for="iMsg" data-i18n="fMsg">Size, color, density, length, curl…</label><textarea id="iMsg" rows="3"></textarea></div>
+    <button class="btn btn-wa" type="submit"><span data-ic="wa"></span><span data-i18n="send">Send on WhatsApp</span></button>
+   </form>
+  </div>
+ </div>
+</div></section>
+
+<footer>
+ <div class="stitch"></div>
+ <div class="wrap">
+  <div><span class="badge-logo"><img src="img/logo-full.png" alt="Messrs Kajol Hair" style="width:150px"></span><p data-i18n="footAbout">Hair cap manufacturer. Factory-direct caps made to your specifications.</p></div>
+  <div><h4 data-i18n="fInfo">Information</h4><a href="#products" data-i18n="navCaps">Caps</a><a href="#process" data-i18n="navProcess">How to order</a><a href="#contact" data-i18n="navContact">Contact</a><a href="#admin">Admin</a></div>
+  <div><h4 data-i18n="footContact">Contact</h4><a data-wa="hello" target="_blank" rel="noopener" id="fWa"></a><a id="fPh"></a><a id="fLo"></a></div>
+  <div class="copy"><span>© <span id="yr"></span> Messrs Kajol Hair. <span data-i18n="rights">All rights reserved.</span></span><span data-i18n="footNote">Made with care in our factory.</span></div>
+ </div>
+</footer>
+<a class="fab" data-wa="hello" target="_blank" rel="noopener" aria-label="WhatsApp" data-ic="wa"></a>
+</div>
+
+<div id="admin" hidden></div>
+<div id="layer"></div>
+
+<script>
+"use strict";
+/* ---------- helpers ---------- */
+const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
+function h(tag,props={},...kids){const e=document.createElement(tag);for(const[k,v]of Object.entries(props||{})){if(v==null||v===false)continue;if(k==='class')e.className=v;else if(k==='text')e.textContent=v;else if(k.startsWith('on'))e.addEventListener(k.slice(2),v);else if(v===true)e.setAttribute(k,'');else e.setAttribute(k,v)}for(const c of kids.flat())if(c!=null&&c!==false)e.append(c.nodeType?c:document.createTextNode(c));return e}
+const P={
+ wa:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.66.15-.2.3-.76.96-.93 1.16-.17.2-.34.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.47-1.75-1.64-2.05-.17-.3-.02-.46.13-.6.13-.13.3-.34.44-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.66-1.6-.9-2.18-.24-.57-.48-.5-.66-.5h-.56c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.7.3 1.26.48 1.7.62.72.23 1.37.2 1.88.12.57-.08 1.75-.72 2-1.41.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35zM12 2a10 10 0 0 0-8.6 15.1L2 22l5.04-1.32A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.18-1.14l-.3-.18-3 .78.8-2.92-.2-.31A8.2 8.2 0 1 1 12 20.2z"/></svg>',
+ phone:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>',
+ mail:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>',
+ pin:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>',
+ user:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>',
+ search:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>',
+ check:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m8 12.5 2.7 2.7L16 9.5"/></svg>',
+ factory:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21V10l6 4V10l6 4V6h3v15z"/><path d="M3 21h18"/></svg>',
+ scissors:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.5 8.5 20 20M8.5 15.5 20 4"/></svg>',
+ box:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8 12 3 3 8v8l9 5 9-5z"/><path d="m3 8 9 5 9-5M12 13v8"/></svg>',
+ globe:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20 15 15 0 0 1 0-20z"/></svg>',
+ home:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 11 9-8 9 8v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></svg>',
+ dash:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9" rx="1"/><rect x="14" y="3" width="7" height="5" rx="1"/><rect x="14" y="12" width="7" height="9" rx="1"/><rect x="3" y="16" width="7" height="5" rx="1"/></svg>',
+ gear:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg>',
+ list:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg>',
+ out:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9"/></svg>',
+ web:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M10 14 21 3M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>'
+};
+const ic=n=>P[n]||'';
+function hydrateIcons(root=document){$$('[data-ic]',root).forEach(e=>{if(!e.dataset.done){e.insertAdjacentHTML('afterbegin',ic(e.dataset.ic));e.dataset.done=1}})}
+function toast(t){const e=h('div',{class:'toast',text:t});document.body.append(e);setTimeout(()=>e.remove(),3200)}
+const logoEl=()=>h('a',{class:'logo',href:'#top'},h('span',{class:'badge-logo'},h('img',{src:'img/emblem.png',alt:''})),h('span',{class:'lt'},h('span',{class:'m',text:'Messrs'}),h('span',{class:'n'},'KAJOL',h('b',{text:'HAIR'}))));
+
+/* ---------- language ---------- */
+const BN_DIG='০১২৩৪৫৬৭৮৯';
+const T={en:{details:'Details',order:'Order now',all:'All',featured:'Popular',copied:'Copied',orderWa:'Order on WhatsApp',custom:'Custom',priceAsk:'Message for price',per:'/ pc',specSize:'Base size',specColor:'Hair color',specDen:'Density',specLen:'Length',specCurl:'Curl',nCaps:'cap styles',allCaps:'All caps',hello:'Hello Messrs Kajol Hair, I would like to know about your hair caps.',price:'Hello, please tell me the price of your hair caps (bulk order).',custom_m:'Hello, I want a custom hair cap. Size / color / density / quantity: ',orderOne:'Hello, I want to order: ',orderOneEnd:'. Size / color / density / quantity: ',inquire:'Hello Messrs Kajol Hair, I would like to inquire.'},bn:{
+tbHot:'হটলাইন',tbMsg:'সরাসরি ফ্যাক্টরি থেকে হেয়ার ক্যাপ — বাল্ক অর্ডারে যোগাযোগ করুন',searchPh:'ক্যাপ খুঁজুন… (মনো, ৪৪, ১৩৪)',orderWa:'WhatsApp-এ অর্ডার',
+navAbout:'আমাদের সম্পর্কে',navProcess:'অর্ডার পদ্ধতি',navContact:'যোগাযোগ',
+s1tag:'ফ্যাক্টরি ডিরেক্ট',s1h:'প্রিমিয়াম হেয়ার ক্যাপ',s1p2:'সরাসরি আমাদের কারখানা থেকে — সেরা মানে, ন্যায্য দামে।',ctaView:'ক্যাপ দেখুন',
+s2tag:'আপনার পছন্দমতো',s2h:'মনো, ৪৪, ১৩৪ ক্যাপ',s2p2:'সাইজ, রঙ, ডেনসিটি ও কার্ল — সবকিছু কাস্টম।',
+s3tag:'বাল্ক ও হোলসেল',s3h:'বেশি নিলে বিশেষ রেট',s3p2:'সেলুন, রিসেলার ও ব্র্যান্ডের জন্য নিয়মিত সাপ্লাই।',askPrice:'দাম জানুন',
+sb1h:'WhatsApp-এ অর্ডার করুন',sb1p:'এখনই মেসেজ দিন',chat:'চ্যাট',sb2h:'কাস্টম ক্যাপ বানাতে চান?',sb2p:'আপনার মাপ ও পছন্দ জানান',sb2b:'ইনকোয়ারি পাঠান',
+f1t:'ফ্যাক্টরি ডিরেক্ট',f1s:'মাঝখানে দালাল নেই',f2t:'সম্পূর্ণ কাস্টম',f2s:'আপনার সাইজ ও রঙে',f3t:'বাল্ক ও হোলসেল',f3s:'নিয়মিত সরবরাহ',f4t:'এক্সপোর্ট রেডি',f4s:'যত্নসহ প্যাকিং',
+catT:'ক্যাটাগরি অনুযায়ী দেখুন',popT:'জনপ্রিয় ক্যাপ',allT:'সব হেয়ার ক্যাপ',noRes:'কোনো ক্যাপ পাওয়া যায়নি।',
+cbT:'আপনার পছন্দমতো কাস্টম ক্যাপ চান?',cbP:'সাইজ, রঙ, ডেনসিটি ও পরিমাণ জানান — আমরা দাম ও সময় জানিয়ে দেব।',
+prT:'কীভাবে অর্ডার করবেন',s1t:'ক্যাপ বেছে নিন',s1p:'উপরের কালেকশন থেকে পছন্দের স্টাইল বাছুন।',s2t:'স্পেসিফিকেশন পাঠান',s2p:'WhatsApp-এ সাইজ, রঙ, ডেনসিটি, লেন্থ, কার্ল ও পরিমাণ জানান।',s3t:'দাম নিশ্চিত করুন',s3p:'আমরা দাম, সময় ও স্যাম্পল সম্পর্কে জানাব।',s4t:'উৎপাদন ও ডেলিভারি',s4p:'আমরা তৈরি, পরীক্ষা, প্যাক ও শিপ করি।',
+abEy:'আমাদের সম্পর্কে',abT:'প্রতিটি ক্যাপের পেছনে দক্ষ হাত',abP:'Messrs Kajol Hair একটি হেয়ার ক্যাপ তৈরির ফ্যাক্টরি। আমাদের টিম যত্ন নিয়ে হাতে প্রতিটি বেস বানায়, যাতে বায়াররা পান একই মান, স্বাভাবিক লুক ও নির্ভরযোগ্য ডেলিভারি।',
+ab1:'প্রশিক্ষিত কারিগরদের হাতে তৈরি বেস',ab2:'প্যাকিংয়ের আগে মান পরীক্ষা',ab3:'WhatsApp বা ফোনে সহজ অর্ডার',
+ctT:'অর্ডার করুন',phone:'ফোন',call:'কল',waUser:'WhatsApp ইউজারনেম',copy:'কপি',loc:'অবস্থান',
+fName:'আপনার নাম',fCountry:'দেশ',fCap:'ক্যাপের ধরন',fQty:'পরিমাণ (পিস)',fMsg:'সাইজ, রঙ, ডেনসিটি, লেন্থ, কার্ল…',send:'WhatsApp-এ পাঠান',
+footAbout:'হেয়ার ক্যাপ প্রস্তুতকারক। আপনার স্পেসিফিকেশন অনুযায়ী ফ্যাক্টরি-ডিরেক্ট ক্যাপ।',fCat:'ক্যাটাগরি',fInfo:'তথ্য',footContact:'যোগাযোগ',rights:'সর্বস্বত্ব সংরক্ষিত।',footNote:'আমাদের ফ্যাক্টরিতে যত্নে তৈরি।',
+mbHome:'হোম',mbCat:'ক্যাটাগরি',
+details:'বিস্তারিত',order:'অর্ডার করুন',all:'সব',featured:'জনপ্রিয়',copied:'কপি হয়েছে',custom:'আপনার পছন্দমতো',priceAsk:'দাম জানতে মেসেজ করুন',per:'/ পিস',
+specSize:'বেস সাইজ',specColor:'চুলের রঙ',specDen:'ডেনসিটি',specLen:'লেন্থ',specCurl:'কার্ল',nCaps:'টি ক্যাপ স্টাইল',allCaps:'সব ক্যাপ',
+hello:'হ্যালো Messrs Kajol Hair, আপনাদের হেয়ার ক্যাপ সম্পর্কে জানতে চাই।',price:'হ্যালো, বাল্ক অর্ডারের জন্য আপনাদের হেয়ার ক্যাপের দাম জানতে চাই।',custom_m:'হ্যালো, আমি কাস্টম হেয়ার ক্যাপ বানাতে চাই। সাইজ / রঙ / ডেনসিটি / পরিমাণ: ',orderOne:'হ্যালো, আমি অর্ডার করতে চাই: ',orderOneEnd:'। সাইজ / রঙ / ডেনসিটি / পরিমাণ: ',inquire:'হ্যালো Messrs Kajol Hair, আমি ইনকোয়ারি করতে চাই।'}};
+let lang='bn';try{lang=localStorage.getItem('kh_lang')||'bn'}catch(e){}
+const t=k=>(T[lang]&&T[lang][k])||T.en[k]||k;
+const nb=v=>lang==='bn'?String(v).replace(/\d/g,d=>BN_DIG[d]):String(v);
+const CATBN={'Mono':'মনো','Popular':'জনপ্রিয়','Lace':'লেইস','Skin / PU':'স্কিন / পিইউ','Closure':'ক্লোজার','Other':'অন্যান্য'};
+const catL=c=>c==='All'?t('all'):(lang==='bn'&&CATBN[c])||c;
+const pname=p=>(lang==='bn'&&p.nameBn)||p.name, pdesc=p=>(lang==='bn'&&p.descBn)||p.desc;
+function applyLang(){document.documentElement.lang=lang;
+ $$('[data-i18n]').forEach(e=>{if(!('en' in e.dataset))e.dataset.en=e.textContent;e.textContent=lang==='bn'&&T.bn[e.dataset.i18n]?T.bn[e.dataset.i18n]:e.dataset.en});
+ $$('[data-i18n-ph]').forEach(e=>{if(!e.dataset.en)e.dataset.en=e.placeholder;e.placeholder=lang==='bn'?T.bn[e.dataset.i18nPh]:e.dataset.en});
+ $$('.lang button').forEach(b=>b.classList.toggle('on',b.dataset.lang===lang));renderPublic()}
+
+/* ---------- data ---------- */
+const DEF_SET={wa:'8801713581569',phone:'+8801713581569',username:'@anwar.hossan.75054689',email:'',location:'Bangladesh',passHash:''};
+const DEF_PASS='kajol2026';
+const DEF_PRODUCTS=[
+ {id:'mono',name:'Mono Cap',nameBn:'মনো ক্যাপ',category:'Mono',status:'available',featured:true,img:'img/cap-skin.jpg',desc:'Fine mono top that is breathable and natural-looking, finished with durable PU edges. A dependable all-day base.',descBn:'মিহি মনো টপ — শ্বাস নেওয়ার উপযোগী ও স্বাভাবিক দেখতে, মজবুত পিইউ এজসহ। সারাদিন ব্যবহারের জন্য নির্ভরযোগ্য বেস।'},
+ {id:'c44',name:'44 Cap',nameBn:'৪৪ ক্যাপ',category:'Popular',status:'available',featured:true,img:'img/cap-lace.jpg',desc:'Our popular 44 base design. Lightweight and comfortable, made in your size, hair color, density and curl.',descBn:'আমাদের জনপ্রিয় ৪৪ বেস ডিজাইন। হালকা ও আরামদায়ক, আপনার সাইজ, চুলের রঙ, ডেনসিটি ও কার্ল অনুযায়ী তৈরি।'},
+ {id:'c134',name:'134 Cap',nameBn:'১৩৪ ক্যাপ',category:'Popular',status:'available',featured:true,img:'img/cap-stand.jpg',desc:'The 134 base: stable, strong construction for regular wear. Custom size and hair specs on request.',descBn:'১৩৪ বেস: নিয়মিত ব্যবহারের জন্য মজবুত ও স্থিতিশীল গড়ন। সাইজ ও চুলের স্পেসিফিকেশন আপনার চাহিদামতো।'},
+ {id:'lacefront',name:'Lace Front Cap',nameBn:'লেইস ফ্রন্ট ক্যাপ',category:'Lace',status:'available',featured:false,img:'img/cap-lace.jpg',desc:'Soft lace front for a natural hairline, with a durable back and sides for secure wear.',descBn:'স্বাভাবিক হেয়ারলাইনের জন্য নরম লেইস ফ্রন্ট, পেছন ও পাশে মজবুত গড়ন।'},
+ {id:'fulllace',name:'Full Lace Cap',nameBn:'ফুল লেইস ক্যাপ',category:'Lace',status:'onrequest',featured:false,img:'img/cap-stand.jpg',desc:'Breathable full-lace base that gives maximum styling freedom. Made to order.',descBn:'শ্বাস নেওয়ার উপযোগী ফুল-লেইস বেস, স্টাইল করার পূর্ণ স্বাধীনতা। অর্ডার অনুযায়ী তৈরি।'},
+ {id:'thinskin',name:'Thin Skin (PU) Cap',nameBn:'থিন স্কিন (পিইউ) ক্যাপ',category:'Skin / PU',status:'available',featured:false,img:'img/cap-skin.jpg',desc:'Ultra-thin PU base that sits flat on the scalp for a clean, natural finish.',descBn:'অতি পাতলা পিইউ বেস, মাথার সাথে মিশে থাকে — পরিষ্কার ও স্বাভাবিক ফিনিশ।'},
+ {id:'closure4',name:'4×4 Lace Closure',nameBn:'৪×৪ লেইস ক্লোজার',category:'Closure',status:'available',featured:false,img:'img/closure-4x4.jpg',desc:'Hand-tied 4×4 lace closure in straight hair, ready to blend with bundles.',descBn:'হাতে বাঁধা ৪×৪ লেইস ক্লোজার, স্ট্রেইট চুলে — বান্ডেলের সাথে সহজে মেশে।'}
+];
+const LSK='kh_local_v1';
+let L={products:{},settings:{},activity:[]};
+try{const r=JSON.parse(localStorage.getItem(LSK)||'null');if(r)L={products:r.products||{},settings:r.settings||{},activity:r.activity||[]}}catch(e){}
+function saveLocal(){try{localStorage.setItem(LSK,JSON.stringify(L))}catch(e){}}
+const S={db:null,assets:null,remote:{},rset:{},ract:[],admin:false,tab:'dash',filter:'All',q:''};
+const statusKeys=['available','onrequest','soldout'];
+const statusEn={available:'Available',onrequest:'Made to order',soldout:'Unavailable'};
+const statusBn={available:'আছে',onrequest:'অর্ডারে তৈরি',soldout:'এখন নেই'};
+const statusLabel=s=>lang==='bn'?statusBn[s]:statusEn[s];
+const settings=()=>({...DEF_SET,...S.rset,...L.settings});
+function products(){const m=new Map(DEF_PRODUCTS.map((p,i)=>[p.id,{...p,order:i}]));
+ for(const src of [S.remote,L.products])for(const[id,d]of Object.entries(src))m.set(id,{...(m.get(id)||{}),...d,id});
+ return [...m.values()].filter(p=>!p.deleted).sort((a,b)=>(a.order??999)-(b.order??999))}
+const activity=()=>[...S.ract,...L.activity].sort((a,b)=>b.ts-a.ts).slice(0,100);
+async function writeDoc(path,data){
+ if(S.db){try{await S.db.doc(path).set(data);return 'cloud'}catch(e){}}
+ const[c,id]=path.split('/');
+ if(c==='products')L.products[id]=data;else if(c==='site')L.settings=data;else if(c==='activity')L.activity.push(data);
+ saveLocal();return 'local'}
+async function save(path,data){const w=await writeDoc(path,data);if(w==='local'&&S.admin)toast('Saved on this device only — publish access needed for everyone');renderAll()}
+async function act(text){const id=Date.now().toString(36)+Math.random().toString(36).slice(2,5);await writeDoc('activity/'+id,{id,ts:Date.now(),text})}
+const sha=async s=>{try{const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(s));return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('')}catch(e){return 'plain:'+s}};
+
+/* ---------- WhatsApp ---------- */
+const waLink=msg=>'https://wa.me/'+settings().wa.replace(/\D/g,'')+(msg?'?text='+encodeURIComponent(msg):'');
+const telHref=()=>'tel:'+settings().phone.replace(/[^+\d]/g,'');
+function wireWa(){const m={hello:t('hello'),price:t('price'),custom:t('custom_m')};$$('[data-wa]').forEach(a=>{a.href=waLink(m[a.dataset.wa]||m.hello)})}
+
+Object.assign(T.en,{navHome:'Home',navCaps:'Caps'});
+Object.assign(T.bn,{navHome:'হোম',navCaps:'ক্যাপ',heroPill:'সরাসরি ফ্যাক্টরি থেকে',h1a:'হেয়ার ক্যাপ নিন',h1b:'সরাসরি ফ্যাক্টরি থেকে',
+ heroSub:'মনো, ৪৪, ১৩৪, লেইস ও থিন স্কিন — আপনার সাইজ, রঙ ও ডেনসিটিতে হাতে তৈরি। দাম জানতে ও অর্ডার করতে WhatsApp-এ মেসেজ দিন।',
+ heroCard:'আমাদের ক্যাপের ধরন',heroAll:'সব ক্যাপ দেখুন →',colT:'আমাদের হেয়ার ক্যাপ',colP:'ক্যাপে ট্যাপ করে বিস্তারিত দেখুন, অর্ডার করতে WhatsApp-এ মেসেজ দিন।',noRes:'কোনো ক্যাপ পাওয়া যায়নি।'});
+/* ---------- public render ---------- */
+const priceEl=p=>{const v=String(p.price??'').trim();return v?h('div',{class:'price'},'৳ '+nb(v),' ',h('small',{text:t('per')})):h('div',{class:'price ask',text:t('priceAsk')})};
+function productCard(p){
+ const ph=h('div',{class:'ph'+(p.img?'':' empty'),onclick:()=>openProduct(p)});
+ ph.append(h('img',{src:p.img||'img/emblem.png',alt:pname(p),loading:'lazy'}));
+ ph.append(h('span',{class:'badge '+p.status,text:statusLabel(p.status)}));
+ if(p.featured)ph.append(h('span',{class:'star',text:'★ '+t('featured')}));
+ const wa=h('a',{class:'btn btn-wa btn-sm',href:waLink(t('orderOne')+pname(p)+t('orderOneEnd')),target:'_blank',rel:'noopener'});wa.insertAdjacentHTML('afterbegin',ic('wa'));wa.append(t('order'));
+ return h('article',{class:'card'},ph,h('div',{class:'bd'},h('span',{class:'cat',text:catL(p.category)}),h('h3',{text:pname(p)}),priceEl(p),h('div',{class:'act'},wa,h('button',{class:'btn btn-line btn-sm',onclick:()=>openProduct(p),text:t('details')}))))}
+function setFilter(c){S.filter=c;renderPublic()}
+function renderPublic(){
+ const all=products();
+ const cats=[...new Set(all.map(p=>p.category).filter(Boolean))];
+ if(S.filter!=='All'&&!cats.includes(S.filter))S.filter='All';
+ $('#heroList').replaceChildren(...all.slice(0,6).map(p=>h('button',{class:'hl',onclick:()=>openProduct(p)},h('i',{class:'dot '+p.status}),h('span',{text:pname(p)}),h('small',{text:statusLabel(p.status)}))));
+ $('#chips').replaceChildren(...['All',...cats].map(c=>h('button',{class:'chip'+(c===S.filter?' on':''),onclick:()=>setFilter(c),text:catL(c)})));
+ const list=all.filter(p=>S.filter==='All'||p.category===S.filter);
+ $('#grid').replaceChildren(...list.map(productCard));$('#noRes').hidden=list.length>0;
+ const s=settings();wireWa();const num='+'+s.wa.replace(/\D/g,'');
+ $('#cWa').textContent=nb(num);$('#cPh').textContent=nb(s.phone);$('#cUser').textContent=s.username;$('#cLoc').textContent=s.location||'';
+ $('#callBtn').href=telHref();$('#rowMail').hidden=!s.email;$('#cMail').textContent=s.email||'';
+ $('#fWa').textContent='WhatsApp: '+nb(num);$('#fPh').textContent=nb(s.phone);$('#fPh').href=telHref();$('#fLo').textContent=s.location||'';
+ const sel=$('#iCap'),cur=sel.value;sel.replaceChildren(h('option',{value:'',text:'—'}),...all.map(p=>h('option',{value:p.name,text:pname(p)})));if(cur)sel.value=cur;
+}
+function closeLayer(){$('#layer').replaceChildren()}
+function openModal(content){const ov=h('div',{class:'ov',onclick:e=>{if(e.target===ov)closeLayer()}});const m=h('div',{class:'modal',role:'dialog','aria-modal':'true'},h('button',{class:'x',onclick:closeLayer,'aria-label':'Close',text:'✕'}),content);ov.append(m);$('#layer').replaceChildren(ov)}
+function openProduct(p){
+ const spec=h('div',{class:'spec'},...['specSize','specColor','specDen','specLen','specCurl'].map(k=>h('div',{},h('span',{text:t(k)}),h('b',{text:t('custom')}))));
+ const wa=h('a',{class:'btn btn-wa',href:waLink(t('orderOne')+pname(p)+t('orderOneEnd')),target:'_blank',rel:'noopener'});wa.insertAdjacentHTML('afterbegin',ic('wa'));wa.append(t('orderWa'));
+ const im=h('div',{class:'im'});if(p.img)im.append(h('img',{src:p.img,alt:pname(p)}));
+ openModal(h('div',{class:'pm'},im,h('div',{class:'tx'},h('span',{class:'eyebrow',text:catL(p.category)}),h('h2',{text:pname(p)}),h('span',{class:'badge '+p.status,style:'position:static;align-self:flex-start',text:statusLabel(p.status)}),priceEl(p),h('p',{style:'margin:0;color:var(--muted)',text:pdesc(p)}),spec,wa)))}
+
+/* ---------- admin ---------- */
+const adminEl=()=>$('#admin');
+function renderAll(){renderPublic();if(!adminEl().hidden)renderAdmin(true)}
+function renderAdmin(soft){
+ const el=adminEl();
+ if(!S.admin){if(soft&&el.querySelector('.login'))return;return renderLogin()}
+ if(!el.querySelector('.ad'))buildShell();
+ $$('.side .t',el).forEach(b=>b.classList.toggle('on',b.dataset.tab===S.tab));
+ const body=$('#abody');
+ if(soft&&S.tab==='settings'&&body.contains(document.activeElement)&&body.querySelector('form'))return;
+ body.replaceChildren(...({dash:viewDash,products:viewProducts,settings:viewSettings,activity:viewActivity}[S.tab]||viewDash)());
+ const sy=$('#sync');if(sy){sy.className='sync'+(S.db?'':' loc');sy.textContent=S.db?'● Cloud sync on':'● This device only'}
+}
+function renderLogin(){
+ const err=h('div',{class:'err'});const pw=h('input',{id:'pw',type:'password',autocomplete:'current-password',placeholder:'Password'});
+ const f=h('form',{onsubmit:async e=>{e.preventDefault();const want=settings().passHash||await sha(DEF_PASS);if(await sha(pw.value)===want){S.admin=true;try{sessionStorage.setItem('kh_admin','1')}catch(x){}renderAdmin()}else{err.textContent='Wrong password';pw.select()}}},
+  h('div',{class:'fld'},h('label',{for:'pw',text:'Admin password'}),pw),err,h('button',{class:'btn btn-gold',type:'submit',style:'width:100%',text:'Sign in'}));
+ adminEl().replaceChildren(h('div',{class:'login'},h('div',{class:'box'},h('img',{class:'fl',src:'img/logo-full.png',alt:'Messrs Kajol Hair'}),h('h2',{text:'Admin Panel'}),h('p',{class:'s',text:'Sign in to manage your website'}),f,h('p',{class:'s',style:'margin:16px 0 0'},h('a',{href:'#top',text:'← Back to website'})))));
+ setTimeout(()=>pw.focus(),50)}
+function tabBtn(id,icn,label){const b=h('button',{class:'t','data-tab':id,onclick:()=>{S.tab=id;renderAdmin()}});b.insertAdjacentHTML('afterbegin',ic(icn));b.append(label);return b}
+function buildShell(){
+ const out=h('button',{class:'t',onclick:()=>{S.admin=false;try{sessionStorage.removeItem('kh_admin')}catch(e){}renderAdmin()}});out.insertAdjacentHTML('afterbegin',ic('out'));out.append('Sign out');
+ const view=h('a',{class:'t',href:'#top'});view.insertAdjacentHTML('afterbegin',ic('web'));view.append('View website');
+ adminEl().replaceChildren(h('div',{class:'ad'},h('aside',{class:'side'},logoEl(),
+  tabBtn('dash','dash','Dashboard'),tabBtn('products','box','Products'),tabBtn('settings','gear','Settings'),tabBtn('activity','list','Activity'),h('div',{class:'sp'}),view,out),
+  h('main',{class:'main-a'},h('div',{id:'abody'}))))}
+const hd=(title,...right)=>h('div',{class:'bar'},h('h2',{text:title}),h('div',{class:'r'},...right,h('span',{class:'sync',id:'sync'})));
+const fmt=ts=>new Date(ts).toLocaleString([], {day:'2-digit',month:'short',hour:'2-digit',minute:'2-digit'});
+function viewDash(){
+ const ps=products(),cnt=k=>ps.filter(p=>p.status===k).length,cats={};ps.forEach(p=>cats[p.category||'Other']=(cats[p.category||'Other']||0)+1);
+ const max=Math.max(1,...Object.values(cats));
+ const stat=(l,v)=>h('div',{class:'stat'},h('small',{text:l}),h('b',{text:String(v)}));
+ const ac=activity().slice(0,6);
+ return[hd('Dashboard',h('a',{class:'btn btn-line btn-sm',href:'#top',text:'View website'})),
+  h('div',{class:'stats'},stat('Total products',ps.length),stat('Available',cnt('available')),stat('Made to order',cnt('onrequest')),stat('Unavailable',cnt('soldout')),stat('Popular',ps.filter(p=>p.featured).length)),
+  h('div',{class:'two-p'},
+   h('div',{class:'panel'},h('h3',{text:'Products by category'}),h('div',{class:'bars'},...Object.entries(cats).map(([c,n])=>h('div',{class:'b'},h('span',{text:c}),h('div',{class:'tr'},h('i',{style:`width:${n/max*100}%`})),h('b',{text:String(n)}))))),
+   h('div',{class:'panel'},h('h3',{text:'Recent activity'}),ac.length?h('div',{class:'alist'},...ac.map(a=>h('div',{},h('time',{text:fmt(a.ts)}),h('span',{text:a.text})))):h('p',{style:'color:var(--muted);margin:0',text:'No activity yet. Changes you make will show here.'}))),
+  h('div',{class:'panel'},h('h3',{text:'Quick actions'}),h('div',{class:'cta-row'},h('button',{class:'btn btn-gold btn-sm',onclick:()=>{S.tab='products';renderAdmin();editProduct()},text:'+ Add product'}),h('button',{class:'btn btn-line btn-sm',onclick:()=>{S.tab='settings';renderAdmin()},text:'Update contact details'}))),
+  S.db?null:h('div',{class:'note',text:'Cloud sync is off for this view, so edits are saved on this device only. Open the page while signed in as the owner to save changes for every visitor.'})]}
+function viewProducts(){
+ const ps=products();
+ const rows=ps.map(p=>{
+  const th=h('div',{class:'th'});if(p.img)th.append(h('img',{src:p.img,alt:''}));
+  const sel=h('select',{onchange:async e=>{await save('products/'+p.id,{...p,status:e.target.value});act(`Changed "${p.name}" status to ${statusEn[e.target.value]}`)}},...statusKeys.map(k=>h('option',{value:k,selected:k===p.status,text:statusEn[k]})));
+  return h('div',{class:'prow'},th,h('div',{},h('b',{text:p.name}),h('small',{text:(p.category||'')+(String(p.price||'').trim()?' · ৳ '+p.price:'')})),h('div',{class:'c3'},sel),h('div',{class:'c4'},h('label',{class:'chk'},h('input',{type:'checkbox',checked:!!p.featured,onchange:async e=>{await save('products/'+p.id,{...p,featured:e.target.checked});act(`${e.target.checked?'Marked popular':'Removed popular'}: "${p.name}"`)}}),'Popular')),
+   h('div',{class:'ac'},h('button',{class:'btn btn-line btn-sm',onclick:()=>editProduct(p),text:'Edit'}),h('button',{class:'btn btn-danger btn-sm',onclick:()=>delProduct(p),text:'Delete'})))});
+ return[hd('Products',h('button',{class:'btn btn-gold btn-sm',onclick:()=>editProduct(),text:'+ Add product'})),h('div',{class:'panel'},rows.length?rows:h('p',{style:'color:var(--muted)',text:'No products yet.'}))]}
+function delProduct(p){
+ openModal(h('div',{class:'form'},h('h2',{text:'Delete product?'}),h('p',{style:'margin:0;color:var(--muted)',text:`"${p.name}" will be removed from the website.`}),
+  h('div',{class:'cta-row'},h('button',{class:'btn btn-danger',onclick:async()=>{closeLayer();await save('products/'+p.id,{id:p.id,deleted:true});act(`Deleted product "${p.name}"`)},text:'Delete'}),h('button',{class:'btn btn-line',onclick:closeLayer,text:'Cancel'}))))}
+async function shrink(file){
+ const url=URL.createObjectURL(file);
+ const img=await new Promise((ok,no)=>{const i=new Image();i.onload=()=>ok(i);i.onerror=no;i.src=url});
+ const sc=Math.min(1,640/Math.max(img.width,img.height)),c=document.createElement('canvas');c.width=Math.round(img.width*sc);c.height=Math.round(img.height*sc);
+ c.getContext('2d').drawImage(img,0,0,c.width,c.height);URL.revokeObjectURL(url);return c.toDataURL('image/jpeg',.72)}
+async function uploadImage(file){
+ if(S.assets){try{const r=await S.assets.upload(file);if(r&&r.url)return r.url}catch(e){}}
+ return shrink(file)}
+function editProduct(p){
+ const isNew=!p;p=p||{id:'p'+Date.now().toString(36),name:'',nameBn:'',category:'',status:'available',featured:false,img:'',desc:'',descBn:'',price:'',order:100+products().length};
+ let img=p.img||'';
+ const pv=h('div',{class:'pv'});const showPv=()=>pv.replaceChildren(img?h('img',{src:img,alt:''}):'No image');showPv();
+ const file=h('input',{type:'file',accept:'image/*',onchange:async e=>{const f=e.target.files[0];if(!f)return;pv.textContent='…';try{img=await uploadImage(f)}catch(x){toast('Could not read that image')}showPv()}});
+ const name=h('input',{id:'pn',required:true,value:p.name}),nameBn=h('input',{id:'pnb',value:p.nameBn||'',placeholder:'যেমন: মনো ক্যাপ'}),
+  cat=h('input',{id:'pc',list:'cats',value:p.category,placeholder:'e.g. Mono, Lace, Closure'}),
+  dl=h('datalist',{id:'cats'},...[...new Set(products().map(x=>x.category).filter(Boolean))].map(c=>h('option',{value:c}))),
+  price=h('input',{id:'pp',inputmode:'numeric',value:p.price||'',placeholder:'Leave empty to show “Message for price”'}),
+  st=h('select',{id:'ps'},...statusKeys.map(k=>h('option',{value:k,selected:k===p.status,text:statusEn[k]}))),
+  ds=h('textarea',{id:'pd',rows:3}),dsb=h('textarea',{id:'pdb',rows:3,placeholder:'বাংলা বর্ণনা (ঐচ্ছিক)'}),ft=h('input',{type:'checkbox',id:'pf',checked:!!p.featured});ds.value=p.desc||'';dsb.value=p.descBn||'';
+ const f=h('form',{class:'form',onsubmit:async e=>{e.preventDefault();const d={...p,name:name.value.trim(),nameBn:nameBn.value.trim(),category:cat.value.trim()||'Other',status:st.value,desc:ds.value.trim(),descBn:dsb.value.trim(),price:price.value.trim(),img,featured:ft.checked};closeLayer();await save('products/'+p.id,d);act(`${isNew?'Added':'Updated'} product "${d.name}"`)}},
+  h('h2',{text:isNew?'Add product':'Edit product'}),
+  h('div',{class:'two'},h('div',{class:'fld'},h('label',{for:'pn',text:'Cap name (English)'}),name),h('div',{class:'fld'},h('label',{for:'pnb',text:'নাম (বাংলা)'}),nameBn)),
+  h('div',{class:'two'},h('div',{class:'fld'},h('label',{for:'pc',text:'Category'}),cat,dl),h('div',{class:'fld'},h('label',{for:'pp',text:'Price (৳ per piece)'}),price)),
+  h('div',{class:'fld'},h('label',{for:'ps',text:'Availability'}),st),
+  h('div',{class:'fld'},h('label',{for:'pd',text:'Description (English)'}),ds),
+  h('div',{class:'fld'},h('label',{for:'pdb',text:'বর্ণনা (বাংলা)'}),dsb),
+  h('div',{class:'fld'},h('label',{text:'Photo'}),h('div',{class:'imgbox'},pv,h('div',{},file,h('div',{style:'margin-top:6px'},h('button',{type:'button',class:'btn btn-line btn-sm',onclick:()=>{img='';file.value='';showPv()},text:'Remove photo'}))))),
+  h('label',{class:'chk'},ft,'Show in “Popular caps”'),
+  h('div',{class:'cta-row'},h('button',{class:'btn btn-gold',type:'submit',text:'Save product'}),h('button',{type:'button',class:'btn btn-line',onclick:closeLayer,text:'Cancel'})));
+ openModal(f)}
+function viewSettings(){
+ const s=settings();const F=(id,label,val,ph,type='text')=>h('div',{class:'fld'},h('label',{for:id,text:label}),h('input',{id,type,value:val||'',placeholder:ph||'',autocomplete:'off'}));
+ const f=h('form',{onsubmit:async e=>{e.preventDefault();const g=i=>$('#'+i,f).value.trim();const d={...settings(),wa:g('sWa').replace(/\D/g,'')||DEF_SET.wa,phone:g('sPh'),username:g('sUs'),email:g('sEm'),location:g('sLo')};
+   const np=$('#sPw',f).value;if(np){if(np.length<6){toast('Password must be at least 6 characters');return}d.passHash=await sha(np)}
+   $('#sPw',f).value='';await save('site/settings',d);act('Updated contact settings'+(np?' and password':''));toast('Settings saved')}},
+  h('div',{class:'two'},F('sWa','WhatsApp number (with country code, digits only)',s.wa,'8801XXXXXXXXX'),F('sPh','Phone number (shown on site)',s.phone,'+8801XXXXXXXXX')),
+  h('div',{class:'two'},F('sUs','WhatsApp username',s.username,'@username'),F('sEm','Email (optional)',s.email,'name@example.com','email')),
+  F('sLo','Location / address',s.location,'City, country'),
+  h('div',{class:'fld'},h('label',{for:'sPw',text:'New admin password (leave empty to keep current)'}),h('input',{id:'sPw',type:'password',autocomplete:'new-password'})),
+  h('div',{},h('button',{class:'btn btn-gold',type:'submit',text:'Save settings'})));
+ f.style.cssText='display:grid;gap:14px';
+ return[hd('Settings'),h('div',{class:'panel'},h('h3',{text:'Contact details'}),f),h('div',{class:'note',text:'Every WhatsApp button opens a chat with the number above. Default admin password is kajol2026 — please change it.'})]}
+function viewActivity(){
+ const a=activity();
+ return[hd('Activity log'),h('div',{class:'panel'},a.length?h('div',{class:'alist'},...a.map(x=>h('div',{},h('time',{text:fmt(x.ts)}),h('span',{text:x.text})))):h('p',{style:'color:var(--muted);margin:0',text:'Nothing yet. Every product or settings change you make is recorded here.'}))]}
+
+/* ---------- boot ---------- */
+function route(){
+ const hs=location.hash.slice(1);const adm=hs==='admin';
+ $('#site').hidden=adm;adminEl().hidden=!adm;closeLayer();
+ if(adm){renderAdmin();window.scrollTo(0,0)}
+ else if(hs)setTimeout(()=>document.getElementById(hs)?.scrollIntoView({behavior:'smooth'}),40)}
+function init(){
+ try{S.admin=sessionStorage.getItem('kh_admin')==='1'}catch(e){}
+ hydrateIcons();$('#yr').textContent=new Date().getFullYear();
+ $$('.lang button').forEach(b=>b.addEventListener('click',()=>{lang=b.dataset.lang;try{localStorage.setItem('kh_lang',lang)}catch(e){}applyLang()}));
+ $('#copyUser').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(settings().username);toast(t('copied'))}catch(e){toast(settings().username)}});
+ $('#inq').addEventListener('submit',e=>{e.preventDefault();
+  const m=[t('inquire'),'Name: '+$('#iName').value.trim(),$('#iCountry').value.trim()&&'Country: '+$('#iCountry').value.trim(),$('#iCap').value&&'Cap type: '+$('#iCap').value,$('#iQty').value.trim()&&'Quantity: '+$('#iQty').value.trim(),$('#iMsg').value.trim()&&'Details: '+$('#iMsg').value.trim()].filter(Boolean).join('\n');
+  const a=h('a',{href:waLink(m),target:'_blank',rel:'noopener'});document.body.append(a);a.click();a.remove()});
+ addEventListener('keydown',e=>{if(e.key==='Escape')closeLayer()});
+ addEventListener('hashchange',route);
+ applyLang();route();initData();
+}
+async function initData(){
+ if(!(window.claude&&claude.use))return;
+ const to=ms=>new Promise(r=>setTimeout(()=>r(null),ms));
+ let db=null;try{db=await Promise.race([claude.use('db'),to(10000)])}catch(e){}
+ if(db){S.db=db;
+  try{db.collection('products').onSnapshot(s=>{const o={};s.docs.forEach(d=>{const v=d.data();o[v.id||d.id]={...v,id:v.id||d.id}});S.remote=o;renderAll()},()=>{})}catch(e){}
+  try{db.doc('site/settings').onSnapshot(s=>{S.rset=s.exists?s.data():{};renderAll()},()=>{})}catch(e){}
+  try{db.collection('activity').orderBy('ts','desc').limit(100).onSnapshot(s=>{S.ract=s.docs.map(d=>d.data());renderAll()},()=>{})}catch(e){}
+  renderAll()}
+ try{S.assets=await Promise.race([claude.use('assets'),to(8000)])}catch(e){}
+}
+init();
+</script>
+</body>
+</html>
