@@ -1,0 +1,26 @@
+<!--{"file":"contact.html","title":"Contact & Inquiry | Messrs Kajol Hair","description":"Contact Messrs Kajol Hair by phone or WhatsApp, or send a product, wholesale or custom order inquiry using our form.","path":"/contact","active":"contact","pageKey":"contact"}-->
+<section class="page-hero">
+  <div class="container"><h1>Contact &amp; Inquiry</h1><p class="lead">Questions, quotes, wholesale and custom orders – send us a message.</p></div>
+</section>
+<section class="section">
+  <div class="container contact-grid">
+    <div>
+      <div class="contact-card">
+        <h2>Messrs Kajol Hair</h2>
+        <ul class="contact-list">
+          <li data-c-row="phone">{{icon:phone}}<span><small>Phone</small><a data-c-tel href="tel:{{c.phoneTel}}"><span data-c="phone">{{c.phone}}</span></a></span></li>
+          <li data-c-row="whatsapp">{{icon:wa}}<span><small>WhatsApp</small><a data-c-wa href="#" target="_blank" rel="noopener"><span data-c="whatsappDisplay">+{{c.whatsapp}}</span></a></span></li>
+          <li data-c-row="whatsappUsername">{{icon:wa}}<span><small>WhatsApp username</small><span data-c="whatsappUsername">{{c.whatsappUsername}}</span></span></li>
+          <li data-c-row="email" hidden>{{icon:mail}}<span><small>Email</small><a data-c-mail href="#"><span data-c="email"></span></a></span></li>
+          <li data-c-row="address" hidden>{{icon:pin}}<span><small>Factory address</small><span data-c="address"></span></span></li>
+        </ul>
+        <p class="btn-row"><a class="btn btn-wa" data-c-wa href="#" target="_blank" rel="noopener">{{icon:wa}} Chat on WhatsApp</a></p>
+      </div>
+      <div class="map-box" id="map-box" hidden></div>
+    </div>
+    <div class="contact-card" id="inquiry">
+      <h2>Business inquiry form</h2>
+      {{inquiry_form}}
+    </div>
+  </div>
+</section>

@@ -1,0 +1,27 @@
+<form class="form inquiry-form" data-inquiry novalidate>
+  <div class="field-row">
+    <div class="field"><label for="f-name">Full name <span class="req" aria-hidden="true">*</span></label><input id="f-name" name="name" type="text" autocomplete="name" required maxlength="120"><p class="field-error" data-error-for="name"></p></div>
+    <div class="field"><label for="f-company">Company name</label><input id="f-company" name="company" type="text" autocomplete="organization" maxlength="160"><p class="field-error" data-error-for="company"></p></div>
+  </div>
+  <div class="field-row">
+    <div class="field"><label for="f-country">Country <span class="req" aria-hidden="true">*</span></label><input id="f-country" name="country" type="text" autocomplete="country-name" required maxlength="80"><p class="field-error" data-error-for="country"></p></div>
+    <div class="field"><label for="f-email">Email address <span class="req" aria-hidden="true">*</span></label><input id="f-email" name="email" type="email" autocomplete="email" required maxlength="160"><p class="field-error" data-error-for="email"></p></div>
+  </div>
+  <div class="field-row">
+    <div class="field"><label for="f-whatsapp">WhatsApp number</label><input id="f-whatsapp" name="whatsapp" type="tel" autocomplete="tel" placeholder="With country code" maxlength="40"><p class="field-error" data-error-for="whatsapp"></p></div>
+    <div class="field"><label for="f-quantity">Required quantity <span class="req" aria-hidden="true">*</span></label><input id="f-quantity" name="quantity" type="text" required maxlength="60" placeholder="e.g. 100 pcs"><p class="field-error" data-error-for="quantity"></p></div>
+  </div>
+  <div class="field-row">
+    <div class="field"><label for="f-productType">Product type <span class="req" aria-hidden="true">*</span></label><select id="f-productType" name="productType" required><option value="">Loading products…</option></select><p class="field-error" data-error-for="productType"></p></div>
+    <div class="field"><label for="f-productCode">Product code</label><input id="f-productCode" name="productCode" type="text" maxlength="60" placeholder="Optional"><p class="field-error" data-error-for="productCode"></p></div>
+  </div>
+  <div class="field"><label for="f-custom">Custom requirements</label><textarea id="f-custom" name="customRequirements" rows="3" maxlength="2000" placeholder="Size, color, design or other special requirements"></textarea></div>
+  <div class="field"><label for="f-message">Additional message</label><textarea id="f-message" name="message" rows="3" maxlength="3000"></textarea></div>
+  <div class="hp" aria-hidden="true"><label for="f-website">Leave this field empty</label><input id="f-website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+  <div class="form-actions">
+    <button class="btn btn-primary" type="submit" data-submit>Send inquiry</button>
+    <button class="btn btn-wa" type="button" data-whatsapp-send>{{icon:wa}} Send via WhatsApp</button>
+  </div>
+  <p class="form-status" role="status" aria-live="polite" data-status></p>
+  <noscript><p class="form-status is-error">Please enable JavaScript to send an inquiry, or contact us by phone or WhatsApp.</p></noscript>
+</form>

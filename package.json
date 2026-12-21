@@ -1,0 +1,16 @@
+{
+  "name": "messrs-kajol-hair",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build:pages": "node scripts/build-pages.mjs",
+    "dev": "node scripts/dev-server.mjs",
+    "test": "node tests/api.test.mjs"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^0.10.4",
+    "@vercel/blob": "^0.27.0"
+  }
+}
