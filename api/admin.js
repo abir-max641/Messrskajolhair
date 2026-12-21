@@ -52,7 +52,7 @@ export default async function handler(req, res) {
   } catch (e) {
     console.error('[api/admin]', r, e);
     const status = e.status || (e.code === '23503' ? 400 : 500);
-    const msg = e.code === '23503' ? 'A related item does not exist (for example the selected category).' : status < 500 ? e.message : e.message?.includes('configured') ? e.message : 'Server error.';
+    const msg = e.code === '23503' ? 'A related item does not exist (for example the selected category).' : status < 500 ? e.message : 'Server error: ' + String(e.message || e).slice(0, 300);
     return fail(res, status, msg);
   }
 }
